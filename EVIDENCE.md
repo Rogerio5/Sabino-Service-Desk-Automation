@@ -15,4 +15,4 @@ Currículo do autor, 15/10/2026, página 2: Sabino.AI — Central de Atendimento
 
 Os registros não constituem uma homologação nova. A tela de submissões comprova a conclusão no Tally, não a entrega de e-mails. O histórico de execução detalhado, exportação original, mensagem Gmail e métricas de tempo permanecem pendentes. Não foi comprovado uso de serviços AWS neste workflow.
 
-As capturas originais contêm dados pessoais e não estão incluídas na distribuição pública. Somente versões sanitizadas podem ser publicadas após revisão.
+As capturas originais contêm dados pessoais e não estão incluídas na distribuição pública. As versões sanitizadas estão disponíveis em [Capturas do projeto](SCREENSHOTS.md). Foram preservadas as informações técnicas necessárias; e-mails e áreas de conta foram ocultados ou recortados. Não foram adicionados nem alterados resultados de testes.

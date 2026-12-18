@@ -49,6 +49,28 @@ Um currículo de outubro de 2026 registra que o fluxo foi publicado e testado de
 
 O projeto está associado à formação AWS re/Start conforme informação do autor. Não há evidência de uso de serviços AWS ou de implantação na AWS neste fluxo. Recursos como Lambda, S3 e DynamoDB não são apresentados como implementados.
 
+## Demonstração visual
+
+Capturas reais recuperadas em 18/12/2026. As imagens foram recortadas ou tiveram dados pessoais ocultados para publicação. Não são simulações de interface.
+
+### 1. Formulário de atendimento — Tally
+
+![Formulário Sabino.AI com campos obrigatórios e categorias de atendimento](evidence-tally-form.png)
+
+### 2. Submissões de teste — Tally
+
+![Duas submissões completas registradas no Tally, com e-mails ocultados](evidence-tally-submissions.png)
+
+### 3. Registro de chamados — Airtable
+
+![Tabela Chamados com registros de teste e respectivos status, com dados pessoais ocultados](evidence-airtable.png)
+
+### 4. Orquestração — Activepieces
+
+![Workflow versão 1: nova submissão Tally, criação de registro Airtable e envio via Gmail](evidence-activepieces.png)
+
+As imagens demonstram a configuração e os registros históricos observados. Não comprovam uma nova execução ponta a ponta nem a entrega do e-mail. Consulte a [documentação das capturas](SCREENSHOTS.md).
+
 ## Documentação
 
 - [Arquitetura e limites](ARCHITECTURE.md)
@@ -59,7 +81,7 @@ O projeto está associado à formação AWS re/Start conforme informação do au
 - [Evidências e rastreabilidade](EVIDENCE.md)
 - [Workflow](WORKFLOW.md)
 - [Modelo de formulário e dados](DATA-MODEL.md)
-- [Capturas a recuperar](SCREENSHOTS.md)
+- [Capturas do projeto](SCREENSHOTS.md)
 
 ## Verificação da documentação
 
