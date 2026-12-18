@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+private/
+exports-raw/
+.DS_Store
+Thumbs.db
