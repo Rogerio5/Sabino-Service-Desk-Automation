@@ -30,6 +30,16 @@ O diagrama representa a sequência lógica recuperada, não uma exportação da 
 | Airtable | Registro dos chamados |
 | Gmail | Confirmação automática |
 
+## Acesso às plataformas
+
+| Plataforma | Acesso oficial | Componente do projeto |
+|---|---|---|
+| Tally | [tally.so](https://tally.so/) | Sabino.AI — Central de Atendimento |
+| Airtable | [airtable.com](https://airtable.com/) | Tabela Chamados |
+| Activepieces | [activepieces.com](https://www.activepieces.com/) | Sabino.AI — Automação de Atendimento |
+
+Os endereços acima levam às plataformas oficiais. O acesso aos ambientes originais depende de autenticação e permissões. Os links específicos do formulário, da base e do fluxo ainda não foram recuperados; nenhuma permissão de compartilhamento foi alterada.
+
 ## Resultado histórico
 
 Um currículo de outubro de 2026 registra que o fluxo foi publicado e testado de ponta a ponta, com três etapas concluídas. A declaração é histórica e não foi reproduzida nesta revisão. Foram recuperadas capturas das três plataformas em 18/12/2026. Elas mostram duas submissões completas no Tally, registros correspondentes no Airtable e a versão #1 do workflow no Activepieces. Logs, exportação, tempos e confirmação de entrega por Gmail ainda não foram recuperados.
